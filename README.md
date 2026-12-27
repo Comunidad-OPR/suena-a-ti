@@ -18,7 +18,7 @@ Pedirle a la IA que escriba natural ayuda poco, porque natural no es un estilo: 
 <picture><source media="(max-width: 600px)" srcset="arte/suena-a-ti-instala-cel.webp"><img src="arte/suena-a-ti-instala.webp" width="100%" alt="Tres pasos: descarga el ZIP, prende Code execution and file creation y súbela en Plugins, Add, Upload plugin."></picture>
 
 1. [Descarga el ZIP](https://github.com/Comunidad-OPR/suena-a-ti/releases/latest/download/suena-a-ti.zip) y no lo descomprimas.
-2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation**.
+2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation** (en algunas cuentas se llama **Create and edit files**).
 3. Abre **Plugins > Add > Upload plugin** y sube el ZIP. Si tu menú dice **Customize**, entra a **Skills**, toca **+**, **Create skill** y **Upload a skill**.
 
 Luego abre un chat, pega tu texto y tres mensajes tuyos, y escribe:
