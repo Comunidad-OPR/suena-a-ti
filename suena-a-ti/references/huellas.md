@@ -64,6 +64,6 @@ Y cuida el país: en México no se dice "vosotros", "ordenador", "móvil", "vale
 
 **Sus mensajes dicen:** "Hola Laura! Ya quedó, pasa cuando gustes" y "Oye me quedé sin tela azul, me llega el jueves".
 
-**Después:** Hola Laura! Oye, tu pedido se me retrasó y todavía no te puedo dar el día. [falta: ¿cuándo queda?] En cuanto lo tenga te aviso.
+**Después:** Hola! Oye, tu pedido se me retrasó y todavía no te puedo dar el día. [falta: ¿cuándo queda?] En cuanto lo tenga te aviso.
 
 El original no decía cuándo ni por qué, así que no se inventa: se marca.
