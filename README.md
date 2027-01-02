@@ -1,11 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="arte/suena-a-ti-portada-cel.webp"><img src="arte/suena-a-ti-portada.webp" width="100%" alt="Suena a ti, skill gratis de OPR. Un correo que suena a IA, con frases tachadas, y abajo el mismo mensaje como lo escribiría una persona."></picture>
 
 <p align="center">
-  <a href="https://github.com/Comunidad-OPR/suena-a-ti/releases/latest/download/suena-a-ti.zip"><img src="arte/boton-descargar.webp" height="52" alt="Descargar gratis"></a>
-  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usarla en ChatGPT"></a>
+  <a href="#instálala-en-claude"><img src="arte/boton-descargar.webp" height="52" alt="Instalar en Claude"></a>
+  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usar en ChatGPT"></a>
 </p>
 
-<p align="center">Para descargarla no necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center">Gratis. No necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center"><sub>Proyecto independiente de OPR Solutions. No está afiliado a Anthropic ni a OpenAI, ni respaldado por ellos.</sub></p>
 
 **Aprende cómo escribes con tres mensajes tuyos y arregla cualquier texto para que suene a ti, en español de México.**
 
@@ -31,7 +32,7 @@ Escoge uno donde das una buena noticia, uno donde pides algo y uno donde resuelv
 
 ## Úsala en ChatGPT
 
-Ahí no se instala. Sube el ZIP a un chat nuevo y escribe:
+Ahí no se instala. [Descarga el ZIP](https://github.com/Comunidad-OPR/suena-a-ti/releases/latest/download/suena-a-ti.zip), súbelo a un chat nuevo y escribe:
 
 ```
 Abre este ZIP, lee SKILL.md y sigue sus instrucciones. Arregla este correo para que suene como estos mensajes, que sí son míos.
