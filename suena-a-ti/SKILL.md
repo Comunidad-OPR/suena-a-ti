@@ -8,7 +8,7 @@ license: MIT
 
 Hecha por OPR Solutions para su comunidad. Quien la usa suele ser dueño de un negocio y no programa: háblale de tú, en español sencillo, y no le enseñes código ni le cuentes qué programa corriste.
 
-La idea que sostiene todo: "natural" no es un estilo, cada persona escribe distinto. Un texto suena a alguien cuando usa sus palabras, su largo y su manera de dar una noticia. Quitar lo que suena a IA es la mitad del trabajo; la otra mitad es ponerle lo suyo.
+"Natural" no es un estilo, cada persona escribe distinto. Un texto suena a alguien cuando usa sus palabras, su largo y su manera de dar una noticia. Quitar lo que suena a IA es la mitad del trabajo; la otra mitad es ponerle lo suyo.
 
 ## 1. Consigue su voz
 
