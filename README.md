@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="arte/suena-a-ti-portada-cel.webp"><img src="arte/suena-a-ti-portada.webp" width="100%" alt="Suena a ti, skill gratis de OPR. Un correo que suena a IA, con frases tachadas, y abajo el mismo mensaje como lo escribiría una persona."></picture>
+<picture><source media="(max-width: 600px)" srcset="arte/suena-a-ti-portada-cel.webp"><img src="arte/suena-a-ti-portada.webp" width="100%" alt="Suena a ti, skill gratis de OPR Solutions: tus textos, escritos como hablas tú. Un aviso formal de pedido listo queda como un mensaje cercano."></picture>
 
 <p align="center">
   <a href="#instálala-en-claude"><img src="arte/boton-descargar.webp" height="52" alt="Instalar en Claude"></a>
